@@ -1,0 +1,5 @@
+numpy
+pandas
+matplotlib
+pygame        # only for sim_pygame, needs Python 3.12
+neuprint-python  # only to fetch the circuit again
